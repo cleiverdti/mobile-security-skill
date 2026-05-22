@@ -2,8 +2,8 @@
   "name": "mobile-security",
   "description": "Mobile application security testing for Android and iOS. OWASP Mobile Top 10 review, attack-surface mapping, surgical remediation. Includes auto-hooks: secrets scanner, AndroidManifest/Info.plist watcher, keyword nudges.",
   "author": {
-    "name": "TODO-fill-in-author-name",
-    "url": "https://github.com/TODO-fill-in-author"
+    "name": "Cleiver Coelho",
+    "url": "https://github.com/cleiverdti"
   },
   "hooks": {
     "SessionStart": [

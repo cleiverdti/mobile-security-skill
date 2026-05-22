@@ -31,7 +31,7 @@ Add to `~/.claude/settings.json`:
     "mobile-security": {
       "source": {
         "source": "github",
-        "repo": "OWNER/claude-mobile-security"
+        "repo": "cleiverdti/mobile-security-skill"
       }
     }
   },
@@ -41,7 +41,7 @@ Add to `~/.claude/settings.json`:
 }
 ```
 
-Replace `OWNER` with the GitHub owner of this repo. Restart Claude Code. Plugin install handles hook registration automatically — no `hooks` block edits needed.
+Restart Claude Code. Plugin install handles hook registration automatically — no `hooks` block edits needed.
 
 Verify install:
 - New session — banner `MOBILE-SECURITY CAPABILITY LOADED` appears in SessionStart context

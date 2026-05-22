@@ -3,8 +3,8 @@
   "name": "mobile-security",
   "description": "Mobile application security testing capability for Claude Code. Android + iOS auditing, OWASP Mobile Top 10, Frida/Burp/MobSF workflow.",
   "owner": {
-    "name": "TODO-fill-in-owner-name",
-    "url": "https://github.com/TODO-fill-in-owner"
+    "name": "Cleiver Coelho",
+    "url": "https://github.com/cleiverdti"
   },
   "plugins": [
     {
