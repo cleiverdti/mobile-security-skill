@@ -1,0 +1,60 @@
+{
+  "name": "mobile-security",
+  "description": "Mobile application security testing for Android and iOS. OWASP Mobile Top 10 review, attack-surface mapping, surgical remediation. Includes auto-hooks: secrets scanner, AndroidManifest/Info.plist watcher, keyword nudges.",
+  "author": {
+    "name": "TODO-fill-in-author-name",
+    "url": "https://github.com/TODO-fill-in-author"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/mobile-security-activate.js\"",
+            "timeout": 5,
+            "statusMessage": "Loading mobile-security capability..."
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/mobile-security-keyword-context.js\"",
+            "timeout": 5,
+            "statusMessage": "Scanning prompt for security topics..."
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/mobile-security-secrets-scan.js\"",
+            "timeout": 5,
+            "statusMessage": "Scanning for hardcoded secrets..."
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/mobile-security-manifest-watch.js\"",
+            "timeout": 5,
+            "statusMessage": "Checking mobile-security implications..."
+          }
+        ]
+      }
+    ]
+  }
+}

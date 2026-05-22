@@ -1,0 +1,14 @@
+# Normalize line endings on commit.
+* text=auto eol=lf
+
+# Force LF for POSIX shell + Node hooks regardless of OS.
+*.sh    text eol=lf
+*.js    text eol=lf
+
+# Force CRLF for PowerShell scripts.
+*.ps1   text eol=crlf
+
+# Treat as binary so no transformation.
+*.png   binary
+*.jpg   binary
+*.ico   binary

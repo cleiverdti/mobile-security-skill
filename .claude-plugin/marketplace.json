@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mobile-security",
+  "description": "Mobile application security testing capability for Claude Code. Android + iOS auditing, OWASP Mobile Top 10, Frida/Burp/MobSF workflow.",
+  "owner": {
+    "name": "TODO-fill-in-owner-name",
+    "url": "https://github.com/TODO-fill-in-owner"
+  },
+  "plugins": [
+    {
+      "name": "mobile-security",
+      "description": "Mobile-app security: skill knowledge base + reviewer/investigator/fixer agents + auto-hooks (secrets scanning, manifest watcher, keyword nudges).",
+      "source": "./",
+      "category": "security"
+    }
+  ]
+}
